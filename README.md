@@ -12,7 +12,7 @@ Explore how identical home-sensor events can accompany different earlier activit
 
 ## Open it offline
 
-1. On GitHub, select **Code → Download ZIP**, then extract the downloaded folder. If you already have **Home_in_Context.zip**, extract that instead.
+1. On GitHub, select **Code → Download ZIP**, then extract the downloaded folder. Use a fresh download to include the five-panel revision.
 2. Double-click **index.html**. If it opens in an editor, right-click it and choose **Open With → Safari** or **Google Chrome**.
 3. Select **Start the investigation**.
 
@@ -96,7 +96,7 @@ No hosted site, QR code, or deployment URL is needed. No hardware purchases or a
 
 ### Manual check before submission
 
-- [ ] Disconnect the internet and open both HTML files from disk.
+- [ ] Disconnect the internet and open all three HTML pages from disk.
 - [ ] Complete both investigations; try an unsupported answer and then a supported answer.
 - [ ] Replay after revealing context; confirm that later samples and final means disappear until their time.
 - [ ] Unshare the wearable; try all three day controls and confirm hidden values stay unavailable.
@@ -134,3 +134,5 @@ After substantive edits, repeat the relevant logic checks and the affected manua
 The project overview makes all four assignment deliverables explicit. Teaching panel 1 states the measurement-versus-interpretation concept. Two added panels cover the audience, learning goals, expertise overlap, the $150 proposed upgrade, and Jude's individual contribution. The five-panel PDF replaces the earlier three-panel version. Scenario values and investigation logic are unchanged.
 
 All five revised PDF pages were rendered and visually inspected on December 6, 2026. All 40 existing logic/state checks passed after the navigation and panel-copy changes. Local links and section anchors in the three HTML pages were checked. These checks do not replace the remaining offline, keyboard, mobile, zoom, and HTML print checks.
+
+The revised project overview loaded in Chrome. Its learning-goal and budget sections were visually inspected, the links between the overview, panels, and interactive app worked, and the Start button opened the first investigation. All five HTML panels fit their desktop page boundaries. This check did not cover mobile, keyboard-only, offline, or HTML print-preview behavior.

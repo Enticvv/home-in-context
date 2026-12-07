@@ -35,3 +35,5 @@ The tabletop sensor station and sleep-association research question in the guide
 ## December 6 assignment alignment
 
 The website and five display panels now explicitly cover the interactive element; the contextual teaching exhibit; audience, learning goals, expertise overlap and proposed improvement budget; and the individual contribution record. The $150 request is based on a $130.50 estimate including a 20% allowance. Vendor prices were rechecked; the door-contact switch is listed as out of stock. The two investigations and fictional values are unchanged. The existing 40 logic checks passed after this revision.
+
+The revised project overview loaded in Chrome. Its learning-goal and budget sections were visually inspected, the links between the overview, panels, and interactive app worked, and the Start button opened the first investigation. All five HTML panels fit their desktop page boundaries. This check did not cover mobile, keyboard-only, offline, or HTML print-preview behavior.
