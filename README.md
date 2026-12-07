@@ -4,9 +4,11 @@ An interactive bioengineering museum exhibit for BIOE 120. **Same room. Differen
 
 Explore how identical home-sensor events can accompany different earlier activity or heart-rate responses. Two short investigations use fictional data to separate recorded clues, supported interpretations, and what remains unknown.
 
+**Try the live exhibit:** [Home, in Context](https://enticvv.github.io/home-in-context/)
+
 **Review the project:** [Design and presentation guide](EXHIBIT_GUIDE.md) · [Printable panels (PDF)](exhibit_panels.pdf) · [Project summary](PROJECT_SUMMARY.md)
 
-## Open it
+## Open it offline
 
 1. On GitHub, select **Code → Download ZIP**, then extract the downloaded folder. If you already have **Home_in_Context.zip**, extract that instead.
 2. Double-click **index.html**. If it opens in an editor, right-click it and choose **Open With → Safari** or **Google Chrome**.
@@ -39,7 +41,7 @@ The repository includes the complete application and its companion materials. Al
 - **Reset for next visitor:** return to the title screen and clear responses. Nothing is stored between visitors.
 - **How it works:** read the explanations and expand Sources. Opening the explanation pauses playback. External source links need internet; the exhibit does not.
 
-Use Tab / Shift+Tab to move between native controls, Space for a checkbox or focused button, arrow keys within a radio group, and Enter to activate a button. Escape closes the explanation dialog. Complete the real-browser keyboard check below before presenting; these instructions have not been verified through an actual browser session here.
+Use Tab / Shift+Tab to move between native controls, Space for a checkbox or focused button, arrow keys within a radio group, and Enter to activate a button. Escape closes the explanation dialog. Complete the keyboard-only check below before presenting; that interaction path has not been verified here.
 
 ## Print
 
@@ -57,6 +59,14 @@ Place the panels beside or behind the laptop. Source notes are compact; the main
 4. Open `exhibit.html` and scroll to **If the laptop is unavailable**. The guide also has both scenario tables. Cover the wearable values, ask for a prediction, then reveal them.
 
 No hosted site, QR code, or deployment URL is needed. No hardware purchases or actual wearable connection are part of this prototype.
+
+## Public links and hosted check — December 6, 2026
+
+- **Public repository:** [Enticvv/home-in-context](https://github.com/Enticvv/home-in-context)
+- **Live exhibit:** [enticvv.github.io/home-in-context](https://enticvv.github.io/home-in-context/)
+- The 40 focused logic checks were rerun and passed.
+- The hosted exhibit was checked in Chrome: the landing screen, both event sequences, initial-answer feedback, wearable reveals, quiet-evening sharing removal, and the walking investigation's takeaway and finish screen worked in the observed interactions. The revealed values were 1,800/12,800 steps and 90/118 bpm, with the 28 bpm difference shown correctly.
+- This hosted check does not establish offline behavior, a complete keyboard-only path, responsive layouts, 200% zoom, HTML print layout, or human learning outcomes. Those checks remain in the checklist below.
 
 ## Actual verification — November 23, 2026
 
@@ -78,7 +88,7 @@ No hosted site, QR code, or deployment URL is needed. No hardware purchases or a
 | Budget | Subtotal $108.75; 20% allowance $21.75; total $130.50; five $150 allowances = $750 |
 | Sources and scope | Publication details and vendor price pages checked; fictional data separated from source claims |
 
-**Verification limit:** The environment rejected starting a local preview server, and browser policy blocked opening a `file:` URL. No browser screenshot, actual offline browser launch, end-to-end browser interaction, keyboard completion, mobile layout, 200% zoom, or HTML print-preview check was performed. No physical print or classmate test was performed. Do these checks on the presentation laptop rather than treating the logic checks as proof of the rendered interface.
+**Initial verification limit:** On November 23, the environment rejected starting a local preview server, and browser policy blocked opening a `file:` URL, so browser interaction was not checked at that time. The December 6 hosted check above adds observed browser behavior. Actual offline launch, keyboard-only completion, mobile layout, 200% zoom, HTML print preview, physical prints, and classmate testing remain unverified. Complete the remaining checks on the presentation laptop.
 
 ### Manual check before submission
 
