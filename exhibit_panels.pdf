@@ -4,7 +4,7 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Count 3 /Kids [6 0 R 8 0 R 10 0 R] >>
+<< /Type /Pages /Count 5 /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R] >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
@@ -19,7 +19,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<< /Length 3004 >>
+<< /Length 3050 >>
 stream
 q 0.969 0.961 0.937 rg 0 0 612 792 re f Q
 BT /F2 10 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 748 Tm (HOME, IN CONTEXT) Tj ET
@@ -40,11 +40,11 @@ BT /F2 18 Tf 0.035 0.42 0.38 rg 1 0 0 1 220 561 Tm (Door opened) Tj ET
 BT /F1 14 Tf 0.098 0.176 0.22 rg 1 0 0 1 220 540 Tm (A contact event) Tj ET
 BT /F2 18 Tf 0.035 0.42 0.38 rg 1 0 0 1 220 509 Tm (Motion detected) Tj ET
 BT /F1 14 Tf 0.098 0.176 0.22 rg 1 0 0 1 220 488 Tm (A clue in a room) Tj ET
-BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 439 Tm (Everyday activity happens across a whole day, often beyond the places and) Tj ET
-BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 418 Tm (times a sensor can observe. Researchers use home sensing to help) Tj ET
-BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 397 Tm (describe routines: a motion sensor records motion in its coverage area,) Tj ET
-BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 376 Tm (while a contact sensor records a door opening or closing. These are timed) Tj ET
-BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 355 Tm (clues, not complete stories. [1]) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 439 Tm (Home sensing records clues about everyday activity. A motion sensor) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 418 Tm (detects motion in its coverage area, while a contact sensor records a door) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 397 Tm (opening or closing. Researchers analyze these timed events to describe) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 376 Tm (routines. [1] This exhibit teaches a central idea: a sensor measurement is) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 355 Tm (evidence, while an activity label is an interpretation that needs support.) Tj ET
 BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 321 Tm (A kitchen motion event does not by itself mean \223cooking.\224 A quiet interval) Tj ET
 BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 300 Tm (does not prove that a room is empty. The same home trace can fit different) Tj ET
 BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 279 Tm (situations. This exhibit assumes one fictional resident on two days. Can you) Tj ET
@@ -143,22 +143,138 @@ BT /F1 8 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 47 Tm ([1] Cook et al. \(2013\). CASA
 BT /F1 8 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 34 Tm ([2] Shcherbina et al. \(2017\). Wrist-worn measurement accuracy. DOI: 10.3390/jpm7020003.) Tj ET
 endstream
 endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 3017 >>
+stream
+q 0.969 0.961 0.937 rg 0 0 612 792 re f Q
+BT /F2 10 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 748 Tm (HOME, IN CONTEXT) Tj ET
+BT /F1 9 Tf 0.098 0.176 0.22 rg 1 0 0 1 370 749 Tm (AUDIENCE AND DESIGN) Tj ET
+q 0.796 0.824 0.812 RG 0.8 w 44 734 m 568 734 l S Q
+BT /F3 40 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 674 Tm (Who is this) Tj ET
+BT /F3 40 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 630 Tm (exhibit for?) Tj ET
+BT /F3 20 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 592 Tm (Intended audience) Tj ET
+BT /F1 13 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 569 Tm (Introductory college students and interested high-school visitors with no background in) Tj ET
+BT /F1 13 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 551 Tm (home sensing. Familiar rooms, short questions, and immediate feedback make the) Tj ET
+BT /F1 13 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 533 Tm (examples approachable.) Tj ET
+BT /F3 20 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 495 Tm (Learning goals) Tj ET
+BT /F2 14 Tf 0.035 0.42 0.38 rg 1 0 0 1 44 471 Tm (1) Tj ET
+BT /F1 13 Tf 0.098 0.176 0.22 rg 1 0 0 1 66 472 Tm (Identify the measurements. Name a home-sensor event and a wearable estimate.) Tj ET
+BT /F2 14 Tf 0.035 0.42 0.38 rg 1 0 0 1 44 445 Tm (2) Tj ET
+BT /F1 13 Tf 0.098 0.176 0.22 rg 1 0 0 1 66 446 Tm (Separate evidence from interpretation. Explain why kitchen motion alone does not) Tj ET
+BT /F1 13 Tf 0.098 0.176 0.22 rg 1 0 0 1 66 428 Tm (establish cooking.) Tj ET
+BT /F2 14 Tf 0.035 0.42 0.38 rg 1 0 0 1 44 401 Tm (3) Tj ET
+BT /F1 13 Tf 0.098 0.176 0.22 rg 1 0 0 1 66 402 Tm (Explain what context adds. Compare identical home events with different earlier) Tj ET
+BT /F1 13 Tf 0.098 0.176 0.22 rg 1 0 0 1 66 384 Tm (steps or heart-rate estimates.) Tj ET
+BT /F2 14 Tf 0.035 0.42 0.38 rg 1 0 0 1 44 357 Tm (4) Tj ET
+BT /F1 13 Tf 0.098 0.176 0.22 rg 1 0 0 1 66 358 Tm (Recognize the limits. Name an unknown cause and explain why unshared) Tj ET
+BT /F1 13 Tf 0.098 0.176 0.22 rg 1 0 0 1 66 340 Tm (information is unavailable, not zero.) Tj ET
+BT /F3 20 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 304 Tm (Overlap in expertise) Tj ET
+BT /F2 13 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 281 Tm (Bioengineering and physiology) Tj ET
+BT /F1 12 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 263 Tm (Interpret activity and heart-rate estimates in relation to the human body.) Tj ET
+BT /F2 13 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 239 Tm (Sensing and computation) Tj ET
+BT /F1 12 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 221 Tm (Organize timed sensor events and compare two sources of evidence.) Tj ET
+BT /F2 13 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 197 Tm (Design and communication) Tj ET
+BT /F1 12 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 179 Tm (Use a familiar home, short questions, and feedback to make the concept understandable.) Tj ET
+q 0.796 0.824 0.812 RG 0.8 w 44 86 m 568 86 l S Q
+BT /F1 9 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 65 Tm (Connects Jude's bioengineering background with his home-sensing research interests.) Tj ET
+BT /F1 9 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 35 Tm (Intended outcomes; no measured learning gains. Jude Welsch / BIOE 120.) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 5010 >>
+stream
+q 0.969 0.961 0.937 rg 0 0 612 792 re f Q
+BT /F2 10 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 748 Tm (HOME, IN CONTEXT) Tj ET
+BT /F1 9 Tf 0.098 0.176 0.22 rg 1 0 0 1 370 749 Tm (PROPOSED NEXT VERSION) Tj ET
+q 0.796 0.824 0.812 RG 0.8 w 44 734 m 568 734 l S Q
+BT /F3 40 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 674 Tm (Build the) Tj ET
+BT /F3 40 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 630 Tm (next prototype) Tj ET
+BT /F1 13 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 599 Tm (Add a USB-powered tabletop station so visitors can trigger real motion and door) Tj ET
+BT /F1 13 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 581 Tm (events, then compare them with fictional wearable examples.) Tj ET
+q 0.894 0.941 0.914 rg 44 538 524 25 re f Q
+BT /F2 10 Tf 0.098 0.176 0.22 rg 1 0 0 1 50 548 Tm (Proposed purchase / allowance) Tj ET
+BT /F2 10 Tf 0.098 0.176 0.22 rg 1 0 0 1 386 548 Tm (Qty) Tj ET
+BT /F2 10 Tf 0.098 0.176 0.22 rg 1 0 0 1 429 548 Tm (Unit) Tj ET
+BT /F2 10 Tf 0.098 0.176 0.22 rg 1 0 0 1 502 548 Tm (Total) Tj ET
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 50 524 Tm (PIR motion sensors) Tj ET
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 392 524 Tm (3) Tj ET
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 429 524 Tm ($9.95) Tj ET
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 502 524 Tm ($29.85) Tj ET
+q 0.796 0.824 0.812 RG 0.8 w 44 515 m 568 515 l S Q
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 50 500 Tm (ESP32 Feather V2, PCB antenna) Tj ET
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 392 500 Tm (1) Tj ET
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 429 500 Tm ($19.95) Tj ET
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 502 500 Tm ($19.95) Tj ET
+q 0.796 0.824 0.812 RG 0.8 w 44 491 m 568 491 l S Q
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 50 476 Tm (Magnetic door-contact switch) Tj ET
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 392 476 Tm (1) Tj ET
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 429 476 Tm ($3.95) Tj ET
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 502 476 Tm ($3.95) Tj ET
+q 0.796 0.824 0.812 RG 0.8 w 44 467 m 568 467 l S Q
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 50 452 Tm (Breadboard, wires, USB power/cable) Tj ET
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 392 452 Tm (1) Tj ET
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 429 452 Tm ($25.00) Tj ET
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 502 452 Tm ($25.00) Tj ET
+q 0.796 0.824 0.812 RG 0.8 w 44 443 m 568 443 l S Q
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 50 428 Tm (Mounting materials and enclosure) Tj ET
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 392 428 Tm (1) Tj ET
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 429 428 Tm ($15.00) Tj ET
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 502 428 Tm ($15.00) Tj ET
+q 0.796 0.824 0.812 RG 0.8 w 44 419 m 568 419 l S Q
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 50 404 Tm (Printing and exhibit materials) Tj ET
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 392 404 Tm (1) Tj ET
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 429 404 Tm ($15.00) Tj ET
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 502 404 Tm ($15.00) Tj ET
+q 0.796 0.824 0.812 RG 0.8 w 44 395 m 568 395 l S Q
+BT /F2 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 50 380 Tm (Subtotal) Tj ET
+BT /F2 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 493 380 Tm ($108.75) Tj ET
+BT /F2 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 50 356 Tm (Tax / shipping allowance, 20%) Tj ET
+BT /F2 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 493 356 Tm ($21.75) Tj ET
+BT /F2 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 50 332 Tm (Estimated total) Tj ET
+BT /F2 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 493 332 Tm ($130.50) Tj ET
+q 0.894 0.941 0.914 rg 44 297 524 25 re f Q
+BT /F2 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 50 308 Tm (Proposed budget request) Tj ET
+BT /F2 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 493 308 Tm ($150.00) Tj ET
+BT /F1 9 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 282 Tm (USD. Prices checked December 6, 2026. Contact switch out of stock; recheck or select a suitable equivalent. The last three) Tj ET
+BT /F1 9 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 270 Tm (items are planning allowances.) Tj ET
+BT /F1 9 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 250 Tm (Borrow a laptop and charger. No hardware bought or built. A new wearable, paid labor, and research deployment are outside) Tj ET
+BT /F1 9 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 238 Tm (this budget.) Tj ET
+q 0.098 0.176 0.22 RG 1.5 w 44 222 m 568 222 l S Q
+BT /F3 25 Tf 0.035 0.42 0.38 rg 1 0 0 1 44 185 Tm (Jude Welsch / 100%) Tj ET
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 165 Tm (Bioengineering. Sole student contributor: concept and research connection; interactive program; panels) Tj ET
+BT /F1 11 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 150 Tm (and learning goals; budget and presentation preparation.) Tj ET
+BT /F1 9 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 129 Tm (100% of student work, confirmed by Jude. Implementation and writing included AI assistance.) Tj ET
+q 0.796 0.824 0.812 RG 0.8 w 44 62 m 568 62 l S Q
+BT /F1 8 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 42 Tm (Price sources: adafruit.com/product/189, /5400, /375. Proposed budget, not purchases.) Tj ET
+BT /F1 8 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 29 Tm (The current interactive program requires no new hardware.) Tj ET
+endstream
+endobj
 xref
-0 12
+0 16
 0000000000 65535 f 
 0000000015 00000 n 
 0000000064 00000 n 
-0000000134 00000 n 
-0000000231 00000 n 
-0000000333 00000 n 
-0000000432 00000 n 
-0000000578 00000 n 
-0000003634 00000 n 
-0000003780 00000 n 
-0000007045 00000 n 
-0000007193 00000 n 
+0000000148 00000 n 
+0000000245 00000 n 
+0000000347 00000 n 
+0000000446 00000 n 
+0000000592 00000 n 
+0000003694 00000 n 
+0000003840 00000 n 
+0000007105 00000 n 
+0000007253 00000 n 
+0000010646 00000 n 
+0000010794 00000 n 
+0000013864 00000 n 
+0000014012 00000 n 
 trailer
-<< /Size 12 /Root 1 0 R >>
+<< /Size 16 /Root 1 0 R >>
 startxref
-10586
+19075
 %%EOF

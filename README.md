@@ -6,6 +6,8 @@ Explore how identical home-sensor events can accompany different earlier activit
 
 **Try the live exhibit:** [Home, in Context](https://enticvv.github.io/home-in-context/)
 
+**Review the assignment deliverables:** [Project overview](project.html) · **Individual contributor:** Jude Welsch (100% of student work)
+
 **Review the project:** [Design and presentation guide](EXHIBIT_GUIDE.md) · [Printable panels (PDF)](exhibit_panels.pdf) · [Project summary](PROJECT_SUMMARY.md)
 
 ## Open it offline
@@ -14,16 +16,18 @@ Explore how identical home-sensor events can accompany different earlier activit
 2. Double-click **index.html**. If it opens in an editor, right-click it and choose **Open With → Safari** or **Google Chrome**.
 3. Select **Start the investigation**.
 
-There is no installation, terminal command, backend, login, API key, or internet requirement. Keep `exhibit.html` beside `index.html` so the **Exhibit panels** link works. The interactive app's data, graphics, styles, and code are all contained in `index.html`.
+There is no installation, terminal command, backend, login, API key, or internet requirement. Keep all HTML files and `exhibit_panels.pdf` in the same folder so the resource links work. The interactive app's data, graphics, styles, and code are all contained in `index.html`.
 
 ## What is included
 
 | File | Purpose |
 | --- | --- |
+| `project.html` | Four assignment deliverables, audience, learning goals, expertise, proposed budget, and individual contribution |
+| `project_materials.py` | Shared content and generator for the overview and two project panels |
 | `index.html` | Both interactive investigations, floor plan, replay, comparison, sharing choice, feedback, explanations and sources |
-| `exhibit.html` | Three printable panels plus a screen-only static comparison fallback |
-| `EXHIBIT_GUIDE.md` | Design statement, audience, learning goals, budget, scaling, expertise/contribution templates, script, sources and rubric checklist |
-| `exhibit_panels.pdf` | Fixed three-page US Letter print version included in the repository and transfer ZIP |
+| `exhibit.html` | Five printable panels: three teaching panels, audience/goals/expertise, and budget/contributions; plus a static fallback |
+| `EXHIBIT_GUIDE.md` | Design statement, audience, learning goals, budget, scaling, expertise overlap and individual contribution, script, sources and rubric checklist |
+| `exhibit_panels.pdf` | Fixed five-page US Letter print version included in the repository and transfer ZIP |
 | `verify_exhibit.cjs` | Optional dependency-free Node logic/state checks |
 | `build_exhibit_materials.py` | Optional dependency-free Python generator for the panels and vector PDF |
 
@@ -45,11 +49,11 @@ Use Tab / Shift+Tab to move between native controls, Space for a checkbox or foc
 
 ## Print
 
-**Preferred:** open [exhibit_panels.pdf](exhibit_panels.pdf) and print all three pages at **Actual size / 100%**, US Letter portrait.
+**Preferred:** open [exhibit_panels.pdf](exhibit_panels.pdf) and print all five pages at **Actual size / 100%**, US Letter portrait.
 
-**Alternative:** open `exhibit.html`, select **Print three panels**, and choose Letter, portrait, 100% scale, with browser headers and footers off. The print CSS requests three pages; this browser print path still needs a print-preview check. The provided PDF has a fixed three-page layout and was visually inspected.
+**Alternative:** open `exhibit.html`, select **Print five panels**, and choose Letter, portrait, 100% scale, with browser headers and footers off. The print CSS requests five pages; this browser print path still needs a print-preview check. The provided PDF has a fixed five-page layout and was visually inspected.
 
-Place the panels beside or behind the laptop. Source notes are compact; the main explanations use larger text. Grayscale printing keeps text labels and boundaries, though a physical print has not been inspected.
+Place teaching panels 1–3 beside or behind the laptop and project panels 4–5 alongside them. Source notes are compact; the main explanations use larger text. Grayscale printing keeps text labels and boundaries, though a physical print has not been inspected.
 
 ## If something goes wrong
 
@@ -83,7 +87,7 @@ No hosted site, QR code, or deployment URL is needed. No hardware purchases or a
 | Play, pause, replay, Next event, restart, reset | Passed with controlled timers, including repeated Play calls and endpoint handling |
 | Opening event visibility | Quiet replay keeps the initial contact event visible before advancing |
 | No saved answers or external runtime dependencies | Source inspection found no storage, fetch, remote scripts, remote fonts, or external image loads |
-| App/panel content parity | All three explanatory texts match; body lengths are 110, 107, and 108 words |
+| App/panel content parity | All three explanatory texts match; original body lengths were 110, 107, and 108 words; the revised first panel has 114 words |
 | PDF panels | Three vector pages created; every panel rendered to PNG with the macOS PDF renderer and visually inspected for clipping, spacing, and readability |
 | Budget | Subtotal $108.75; 20% allowance $21.75; total $130.50; five $150 allowances = $750 |
 | Sources and scope | Publication details and vendor price pages checked; fictional data separated from source claims |
@@ -98,8 +102,8 @@ No hosted site, QR code, or deployment URL is needed. No hardware purchases or a
 - [ ] Unshare the wearable; try all three day controls and confirm hidden values stay unavailable.
 - [ ] Use only the keyboard to complete the core flow and reset it.
 - [ ] Inspect at a normal laptop size, a phone-width window, and 200% zoom; ensure every essential control can be reached without horizontal clipping.
-- [ ] If printing HTML, confirm exactly three readable pages in print preview; otherwise use the inspected PDF.
-- [ ] Confirm names/majors and actual contributions; run the proposed two-classmate test and rehearse the script.
+- [ ] If printing HTML, confirm exactly five readable pages in print preview; otherwise use the inspected PDF.
+- [ ] Run the proposed two-classmate test and rehearse the script. Jude is the confirmed sole student contributor.
 
 ## Optional maintenance
 
@@ -121,6 +125,12 @@ To keep the PDF elsewhere, pass the desired PDF path as the output argument. An 
 
 Edit the `CASES` data near the bottom of `index.html` to change fictional values or questions. Keep exactly one `homeEvents` array per case so the two days remain comparable. Heart-rate means derive from the samples, but the guide's tables and static fallback must be updated if values change.
 
-Edit `PANEL_COPY` in `index.html` for explanations, then regenerate the print materials so they stay matched. Fill actual team information and contributions in `EXHIBIT_GUIDE.md`; do not substitute fictional names or claim AI-produced code as a student's completed work without describing their real role.
+Edit `PANEL_COPY` in `index.html` for explanations, then regenerate the print materials so they stay matched. The individual contribution record in `EXHIBIT_GUIDE.md` reflects Jude's confirmation of 100% of student work; it separately documents AI assistance. Keep that record factual when revising it.
 
 After substantive edits, repeat the relevant logic checks and the affected manual browser/print checks. Keep the data label and evidence limitations visible.
+
+## December 6 assignment revision
+
+The project overview makes all four assignment deliverables explicit. Teaching panel 1 states the measurement-versus-interpretation concept. Two added panels cover the audience, learning goals, expertise overlap, the $150 proposed upgrade, and Jude's individual contribution. The five-panel PDF replaces the earlier three-panel version. Scenario values and investigation logic are unchanged.
+
+All five revised PDF pages were rendered and visually inspected on December 6, 2026. All 40 existing logic/state checks passed after the navigation and panel-copy changes. Local links and section anchors in the three HTML pages were checked. These checks do not replace the remaining offline, keyboard, mobile, zoom, and HTML print checks.

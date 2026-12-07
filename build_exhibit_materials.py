@@ -10,6 +10,7 @@ import html
 import re
 import sys
 from pathlib import Path
+from project_materials import EXTRA_CSS, extra_panels_html, render_overview, add_pdf_pages
 
 ROOT = Path(__file__).resolve().parent
 source = (ROOT / 'index.html').read_text()
@@ -32,6 +33,7 @@ fallback = '''<section class="fallback"><h2>If the laptop is unavailable</h2><p>
 stylesheet = '''
 :root{--ink:#192d38;--teal:#096b61;--line:#cbd2cf;--paper:#f7f5ef}*{box-sizing:border-box}body{margin:0;background:#e4e8e2;color:var(--ink);font:20px/1.48 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}a{color:var(--teal)}.toolbar{max-width:816px;margin:20px auto;display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:0 18px;font-size:16px}.toolbar button{padding:12px 20px;border:0;border-radius:7px;background:var(--teal);color:white;font:inherit;cursor:pointer}.panel{width:8.5in;height:11in;margin:24px auto;background:var(--paper);padding:.58in .62in;position:relative;display:flex;flex-direction:column;box-shadow:0 4px 22px #192d3818}.topline{font-size:12px;text-transform:uppercase;letter-spacing:.13em;padding-bottom:14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between}h1{font:56px/1.03 Georgia,serif;letter-spacing:-.04em;margin:23px 0 20px;max-width:620px}.body p{margin:0 0 14px}.diagram{margin:4px 0 22px;font-size:16px}.diagram b,.diagram span{display:block}.diagram span{margin-top:5px}.home-diagram{display:flex;align-items:center;gap:30px;background:#e4f0e9;padding:15px 23px;border-radius:8px}.house-icon{width:185px;color:var(--teal);flex-shrink:0}.house-icon svg{width:100%;display:block}.home-diagram b:not(:first-child){margin-top:16px}.sources-row{display:grid;grid-template-columns:1fr 1fr;gap:15px}.sources-row div{background:#e4f0e9;padding:14px;border:1px solid #b6c7bc;border-radius:6px}.sources-row div:last-child{background:#eee7f6;border-color:#c6b5d8}.join{height:18px;border-left:2px solid var(--ink);width:1px;margin:auto}.combined{border:1px solid var(--ink);border-radius:6px;padding:12px 14px}.distinctions{display:grid;grid-template-columns:1fr 1fr 1fr;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}.distinctions div{padding:18px 10px}.distinctions div+div{border-left:1px solid var(--line)}.distinctions b{font-size:16px}.distinctions span{font-size:15px}.panel-footer{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:11px;line-height:1.4}.panel-footer p{margin:5px 0}.research{font-size:12px}.fictional{font-weight:650}.fallback{max-width:816px;margin:30px auto;padding:25px;background:white;font-size:17px}.fallback h2{font:32px Georgia,serif}.fallback table{width:100%;border-collapse:collapse;font-size:15px}.fallback td,.fallback th{padding:12px;border:1px solid var(--line);text-align:left;vertical-align:top}.fallback th{background:#e4f0e9}button:focus-visible,a:focus-visible{outline:3px solid #b76c13;outline-offset:4px}@page{size:letter portrait;margin:0}@media print{body{background:white}.toolbar,.fallback{display:none!important}.panel{margin:0;box-shadow:none;break-after:page;page-break-after:always;print-color-adjust:exact;-webkit-print-color-adjust:exact}.panel:last-of-type{break-after:auto;page-break-after:auto}}@media screen and (max-width:850px){.panel{width:calc(100% - 24px);height:auto;min-height:0;padding:28px;margin:18px 12px}h1{font-size:43px}.body{font-size:18px}.panel-footer{margin-top:20px}.house-icon{width:120px}.home-diagram{padding:15px;gap:12px}.fallback{margin:15px 12px;padding:18px}.fallback table{font-size:13px}.fallback td,.fallback th{padding:7px}.sources-row{grid-template-columns:1fr}.distinctions{grid-template-columns:1fr}.distinctions div+div{border-left:0;border-top:1px solid var(--line)}}
 '''
+stylesheet += EXTRA_CSS
 sections = []
 for i, panel in enumerate(PANELS):
     sections.append('<article class="panel"><div class="topline"><span>Home, in Context</span><span>A bioengineering exhibit</span></div>'
@@ -39,7 +41,9 @@ for i, panel in enumerate(PANELS):
                     + '<div class="body">' + ''.join('<p>' + html.escape(p) + '</p>' for p in panel['text']) + '</div>'
                     + '<footer class="panel-footer"><p class="research">' + RESEARCH + '</p><p class="fictional">Simulated demonstration - fictional data</p>'
                     + ''.join('<p>' + r + '</p>' for r in REFERENCES) + '</footer></article>')
-html_file = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Home, in Context - Exhibit panels</title><style>' + stylesheet + '</style></head><body><nav class="toolbar"><button onclick="window.print()">Print three panels</button><a href="index.html">Open the investigation</a><span>US Letter · portrait · 100% scale · headers/footers off</span></nav><main>' + ''.join(sections) + '</main>' + fallback + '</body></html>'
+sections.append(extra_panels_html())
+(ROOT / 'project.html').write_text(render_overview())
+html_file = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Home, in Context - Exhibit panels</title><style>' + stylesheet + '</style></head><body><nav class="toolbar"><button onclick="window.print()">Print five panels</button><a href="index.html">Open the investigation</a><a href="project.html">Project overview</a><span>US Letter · portrait · 100% scale · headers/footers off</span></nav><main>' + ''.join(sections) + '</main>' + fallback + '</body></html>'
 (ROOT / 'exhibit.html').write_text(html_file)
 
 # Minimal vector PDF writer: built-in PDF fonts, lines, boxes and text only.
@@ -141,6 +145,8 @@ def write_pdf(path, pages):
     for offset in offsets[1:]:result+=('%010d 00000 n \n'%offset).encode()
     result+=('trailer\n<< /Size %s /Root 1 0 R >>\nstartxref\n%s\n%%%%EOF\n'%(len(objects),start)).encode()
     path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(result)
+
+add_pdf_pages(canvases, Canvas)
 
 pdf_path=Path(sys.argv[1]) if len(sys.argv)>1 else ROOT/'exhibit_panels.pdf'
 write_pdf(pdf_path,canvases)
