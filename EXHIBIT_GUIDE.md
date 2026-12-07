@@ -201,7 +201,7 @@ Publication details and cited claim scope were checked against the source pages 
 
 | Category | Weight | Deliverable evidence | Student action still needed |
 | --- | ---: | --- | --- |
-| Interactive element | 20% | Both investigations in `index.html`; choices, feedback, reveal, sharing, comparison, reset | Complete the manual browser and keyboard checks in README |
+| Interactive element | 20% | Both investigations in `index.html`; choices, feedback, reveal, sharing, comparison, reset | Hosted keyboard, mobile, and zoom checks passed; complete the remaining presentation-laptop checks in README |
 | Exhibit | 40% | Five panels in `exhibit.html` and the PDF; matching app explanations; sensors, physiology, computation, uncertainty, sources | Print and position the panels; confirm readability at the actual table |
 | Design | 25% | Audience, goals, research link, expertise overlap, upgrade proposal, budget, scaling, test plan in this guide | Record actual visitor feedback |
 | Presentation quality | 5% | Title screen, offline implementation, three-minute script, static comparison fallback | Rehearse and test on the presentation laptop |

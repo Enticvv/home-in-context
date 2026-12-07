@@ -14,7 +14,7 @@ The exhibit is inspired by an interest in combining home sensing with wearable c
 - [Interactive exhibit](index.html): two investigations, replay, prediction, wearable reveal, day comparison, information-sharing choice, and reset.
 - [Printable panels and static fallback](exhibit.html).
 - [Five-page panel PDF](exhibit_panels.pdf).
-- [Design and presentation guide](EXHIBIT_GUIDE.md): audience, goals, scientific context, proposed budget, contribution template, presenter script, references, and rubric checklist.
+- [Design and presentation guide](EXHIBIT_GUIDE.md): audience, goals, scientific context, proposed budget, individual contribution record, presenter script, references, and rubric checklist.
 - [README](README.md): opening instructions, verification, and remaining checks.
 
 ## Investigations
@@ -36,4 +36,6 @@ The tabletop sensor station and sleep-association research question in the guide
 
 The website and five display panels now explicitly cover the interactive element; the contextual teaching exhibit; audience, learning goals, expertise overlap and proposed improvement budget; and the individual contribution record. The $150 request is based on a $130.50 estimate including a 20% allowance. Vendor prices were rechecked; the door-contact switch is listed as out of stock. The two investigations and fictional values are unchanged. The existing 40 logic checks passed after this revision.
 
-The revised project overview loaded in Chrome. Its learning-goal and budget sections were visually inspected, the links between the overview, panels, and interactive app worked, and the Start button opened the first investigation. All five HTML panels fit their desktop page boundaries. This check did not cover mobile, keyboard-only, offline, or HTML print-preview behavior.
+The revised site was checked in Chrome on December 6. Both investigations completed at a 390 × 844 phone viewport and through a keyboard-only path, including sharing removal, the sample table, finish, and reset. The app, overview, and panels fit at phone width and at 200% browser zoom without horizontal overflow. All five HTML panels fit their desktop page boundaries, and the print button produced a five-page print preview. GitHub Pages deployed the revised site successfully.
+
+Direct local-file browser testing was blocked by the automation URL policy. Offline launch on the presentation laptop, physical printing, screen-reader use, classmate testing, and rehearsal remain unverified; the source has no external runtime dependencies.

@@ -45,13 +45,13 @@ The repository includes the complete application and its companion materials. Al
 - **Reset for next visitor:** return to the title screen and clear responses. Nothing is stored between visitors.
 - **How it works:** read the explanations and expand Sources. Opening the explanation pauses playback. External source links need internet; the exhibit does not.
 
-Use Tab / Shift+Tab to move between native controls, Space for a checkbox or focused button, arrow keys within a radio group, and Enter to activate a button. Escape closes the explanation dialog. Complete the keyboard-only check below before presenting; that interaction path has not been verified here.
+Use Tab / Shift+Tab to move between native controls, Space for a checkbox or focused button, arrow keys within a radio group, and Enter to activate a button. Escape closes the explanation dialog. Both investigations, the sample table, information-sharing choice, finish, and reset were completed using only the keyboard in Chrome on December 6, 2026.
 
 ## Print
 
 **Preferred:** open [exhibit_panels.pdf](exhibit_panels.pdf) and print all five pages at **Actual size / 100%**, US Letter portrait.
 
-**Alternative:** open `exhibit.html`, select **Print five panels**, and choose Letter, portrait, 100% scale, with browser headers and footers off. The print CSS requests five pages; this browser print path still needs a print-preview check. The provided PDF has a fixed five-page layout and was visually inspected.
+**Alternative:** open `exhibit.html`, select **Print five panels**, and choose Letter, portrait, 100% scale, with browser headers and footers off. Chrome's print preview was verified to contain exactly five pages. The provided PDF also has a fixed five-page layout and was visually inspected.
 
 Place teaching panels 1–3 beside or behind the laptop and project panels 4–5 alongside them. Source notes are compact; the main explanations use larger text. Grayscale printing keeps text labels and boundaries, though a physical print has not been inspected.
 
@@ -70,7 +70,11 @@ No hosted site, QR code, or deployment URL is needed. No hardware purchases or a
 - **Live exhibit:** [enticvv.github.io/home-in-context](https://enticvv.github.io/home-in-context/)
 - The 40 focused logic checks were rerun and passed.
 - The hosted exhibit was checked in Chrome: the landing screen, both event sequences, initial-answer feedback, wearable reveals, quiet-evening sharing removal, and the walking investigation's takeaway and finish screen worked in the observed interactions. The revealed values were 1,800/12,800 steps and 90/118 bpm, with the 28 bpm difference shown correctly.
-- This hosted check does not establish offline behavior, a complete keyboard-only path, responsive layouts, 200% zoom, HTML print layout, or human learning outcomes. Those checks remain in the checklist below.
+- Both investigations were completed at a 390 × 844 phone viewport. The app, project overview, and all five HTML panels fit the viewport without horizontal overflow.
+- Both investigations, sensor explanations, radio answers, sharing removal, the sample table, finish, and reset were completed using only the keyboard. A visible focus outline was checked. Escape closed the help dialog and returned focus to its opener.
+- Chrome's actual page zoom was set to 200%. The app, project overview, and panels reflowed without horizontal overflow at the resulting 756 CSS-pixel width. Zoom and viewport overrides were restored afterward.
+- The HTML print button opened Chrome's print preview with exactly five pages. At normal desktop size, all five panels' content blocks stayed above their footers and within page boundaries.
+- GitHub Pages deployment succeeded for the revised site. These checks do not establish direct offline browser operation, physical print quality, screen-reader usability, or human learning outcomes.
 
 ## Actual verification — November 23, 2026
 
@@ -92,7 +96,7 @@ No hosted site, QR code, or deployment URL is needed. No hardware purchases or a
 | Budget | Subtotal $108.75; 20% allowance $21.75; total $130.50; five $150 allowances = $750 |
 | Sources and scope | Publication details and vendor price pages checked; fictional data separated from source claims |
 
-**Initial verification limit:** On November 23, the environment rejected starting a local preview server, and browser policy blocked opening a `file:` URL, so browser interaction was not checked at that time. The December 6 hosted check above adds observed browser behavior. Actual offline launch, keyboard-only completion, mobile layout, 200% zoom, HTML print preview, physical prints, and classmate testing remain unverified. Complete the remaining checks on the presentation laptop.
+**Verification limit:** On November 23, the environment rejected starting a local preview server, and browser policy blocked opening a `file:` URL. A December 6 attempt to open the local file was also blocked by browser automation policy. The hosted checks above verify the live HTTPS version. Actual offline launch, physical prints, screen-reader use, and classmate testing remain unverified. Complete the remaining checks on the presentation laptop.
 
 ### Manual check before submission
 
@@ -100,9 +104,10 @@ No hosted site, QR code, or deployment URL is needed. No hardware purchases or a
 - [ ] Complete both investigations; try an unsupported answer and then a supported answer.
 - [ ] Replay after revealing context; confirm that later samples and final means disappear until their time.
 - [ ] Unshare the wearable; try all three day controls and confirm hidden values stay unavailable.
-- [ ] Use only the keyboard to complete the core flow and reset it.
-- [ ] Inspect at a normal laptop size, a phone-width window, and 200% zoom; ensure every essential control can be reached without horizontal clipping.
-- [ ] If printing HTML, confirm exactly five readable pages in print preview; otherwise use the inspected PDF.
+- [x] Use only the keyboard to complete the core flow and reset it — verified in hosted Chrome on December 6.
+- [x] Inspect at a normal laptop size, a phone-width window, and 200% zoom — verified in Chrome without horizontal clipping.
+- [x] Confirm exactly five pages in HTML print preview — verified in Chrome; the provided PDF was also visually inspected.
+- [ ] Inspect a physical print and recheck the exhibit on the presentation laptop.
 - [ ] Run the proposed two-classmate test and rehearse the script. Jude is the confirmed sole student contributor.
 
 ## Optional maintenance
@@ -133,6 +138,6 @@ After substantive edits, repeat the relevant logic checks and the affected manua
 
 The project overview makes all four assignment deliverables explicit. Teaching panel 1 states the measurement-versus-interpretation concept. Two added panels cover the audience, learning goals, expertise overlap, the $150 proposed upgrade, and Jude's individual contribution. The five-panel PDF replaces the earlier three-panel version. Scenario values and investigation logic are unchanged.
 
-All five revised PDF pages were rendered and visually inspected on December 6, 2026. All 40 existing logic/state checks passed after the navigation and panel-copy changes. Local links and section anchors in the three HTML pages were checked. These checks do not replace the remaining offline, keyboard, mobile, zoom, and HTML print checks.
+All five revised PDF pages were rendered and visually inspected on December 6, 2026. All 40 existing logic/state checks passed after the navigation and panel-copy changes. Local links and section anchors in the three HTML pages were checked.
 
-The revised project overview loaded in Chrome. Its learning-goal and budget sections were visually inspected, the links between the overview, panels, and interactive app worked, and the Start button opened the first investigation. All five HTML panels fit their desktop page boundaries. This check did not cover mobile, keyboard-only, offline, or HTML print-preview behavior.
+The revised project overview loaded in Chrome. Its learning-goal and budget sections were visually inspected, and the links between the overview, panels, and interactive app worked. Follow-up checks covered phone layouts, a complete keyboard-only path, 200% zoom, and five-page HTML print preview as recorded above. Offline launch and human presentation checks remain separate.
