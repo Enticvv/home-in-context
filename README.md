@@ -1,0 +1,116 @@
+# Home, in Context
+
+An interactive bioengineering museum exhibit for BIOE 120. **Same room. Different story.**
+
+Explore how identical home-sensor events can accompany different earlier activity or heart-rate responses. Two short investigations use fictional data to separate recorded clues, supported interpretations, and what remains unknown.
+
+**Review the project:** [Design and presentation guide](EXHIBIT_GUIDE.md) · [Printable panels (PDF)](exhibit_panels.pdf) · [Project summary](PROJECT_SUMMARY.md)
+
+## Open it
+
+1. On GitHub, select **Code → Download ZIP**, then extract the downloaded folder. If you already have **Home_in_Context.zip**, extract that instead.
+2. Double-click **index.html**. If it opens in an editor, right-click it and choose **Open With → Safari** or **Google Chrome**.
+3. Select **Start the investigation**.
+
+There is no installation, terminal command, backend, login, API key, or internet requirement. Keep `exhibit.html` beside `index.html` so the **Exhibit panels** link works. The interactive app's data, graphics, styles, and code are all contained in `index.html`.
+
+## What is included
+
+| File | Purpose |
+| --- | --- |
+| `index.html` | Both interactive investigations, floor plan, replay, comparison, sharing choice, feedback, explanations and sources |
+| `exhibit.html` | Three printable panels plus a screen-only static comparison fallback |
+| `EXHIBIT_GUIDE.md` | Design statement, audience, learning goals, budget, scaling, expertise/contribution templates, script, sources and rubric checklist |
+| `exhibit_panels.pdf` | Fixed three-page US Letter print version included in the repository and transfer ZIP |
+| `verify_exhibit.cjs` | Optional dependency-free Node logic/state checks |
+| `build_exhibit_materials.py` | Optional dependency-free Python generator for the panels and vector PDF |
+
+The repository includes the complete application and its companion materials. All scenario data are fictional; no participant data or connected health accounts are included.
+
+## During class
+
+- **Play / Pause:** automatically replay the current observation window. Each full replay takes about 12 seconds. The quiet-evening replay gives event transitions equal screen time and compresses the long quiet interval more; use the displayed simulated clock for event times.
+- **Next event:** advance at your own pace, including the non-sensor endpoint. Six presses from the starting state complete either case.
+- **Restart investigation:** clear the current case's time, answers, and revealed context.
+- **Reveal wearable clues:** available after observing the window and choosing an initial interpretation. Unsupported choices receive an explanation and can be changed.
+- **Day A / Day B / Compare:** select visible evidence. Choose Compare to answer the shared-data takeaway question.
+- **Use wearable clues:** remove or restore fictional wearable evidence; home events do not change.
+- **Next investigation:** proceed after a supported takeaway answer. The investigation buttons also allow a direct jump.
+- **Reset for next visitor:** return to the title screen and clear responses. Nothing is stored between visitors.
+- **How it works:** read the explanations and expand Sources. Opening the explanation pauses playback. External source links need internet; the exhibit does not.
+
+Use Tab / Shift+Tab to move between native controls, Space for a checkbox or focused button, arrow keys within a radio group, and Enter to activate a button. Escape closes the explanation dialog. Complete the real-browser keyboard check below before presenting; these instructions have not been verified through an actual browser session here.
+
+## Print
+
+**Preferred:** open [exhibit_panels.pdf](exhibit_panels.pdf) and print all three pages at **Actual size / 100%**, US Letter portrait.
+
+**Alternative:** open `exhibit.html`, select **Print three panels**, and choose Letter, portrait, 100% scale, with browser headers and footers off. The print CSS requests three pages; this browser print path still needs a print-preview check. The provided PDF has a fixed three-page layout and was visually inspected.
+
+Place the panels beside or behind the laptop. Source notes are compact; the main explanations use larger text. Grayscale printing keeps text labels and boundaries, though a physical print has not been inspected.
+
+## If something goes wrong
+
+1. Select **Restart investigation** or **Reset for next visitor**.
+2. If necessary, reload the browser tab or reopen `index.html`. No answers need to be recovered.
+3. If JavaScript is disabled, enable it for this local file or use the static material.
+4. Open `exhibit.html` and scroll to **If the laptop is unavailable**. The guide also has both scenario tables. Cover the wearable values, ask for a prediction, then reveal them.
+
+No hosted site, QR code, or deployment URL is needed. No hardware purchases or actual wearable connection are part of this prototype.
+
+## Actual verification — November 23, 2026
+
+**40 focused checks passed** using `node verify_exhibit.cjs`. The test runs the app's own JavaScript with a lightweight DOM stub and a controlled timer. It checks logic and rendered strings; it does not replace a browser.
+
+| Check | Result and scope |
+| --- | --- |
+| JavaScript syntax and initial state | Passed in Node |
+| Both complete investigation paths | Passed with simulated button/change events and feedback in the DOM stub |
+| Identical home evidence across days, reveal and sharing | Passed for both cases at multiple times |
+| Future evidence excluded | Checked at every whole simulated second for home events and heart-rate samples |
+| Arithmetic | Final means 90 and 118 bpm; difference 28 bpm; partial sample means verified |
+| Missing information | Values and dependent displayed conclusions removed; unavailable represented without zero substitution |
+| Play, pause, replay, Next event, restart, reset | Passed with controlled timers, including repeated Play calls and endpoint handling |
+| Opening event visibility | Quiet replay keeps the initial contact event visible before advancing |
+| No saved answers or external runtime dependencies | Source inspection found no storage, fetch, remote scripts, remote fonts, or external image loads |
+| App/panel content parity | All three explanatory texts match; body lengths are 110, 107, and 108 words |
+| PDF panels | Three vector pages created; every panel rendered to PNG with the macOS PDF renderer and visually inspected for clipping, spacing, and readability |
+| Budget | Subtotal $108.75; 20% allowance $21.75; total $130.50; five $150 allowances = $750 |
+| Sources and scope | Publication details and vendor price pages checked; fictional data separated from source claims |
+
+**Verification limit:** The environment rejected starting a local preview server, and browser policy blocked opening a `file:` URL. No browser screenshot, actual offline browser launch, end-to-end browser interaction, keyboard completion, mobile layout, 200% zoom, or HTML print-preview check was performed. No physical print or classmate test was performed. Do these checks on the presentation laptop rather than treating the logic checks as proof of the rendered interface.
+
+### Manual check before submission
+
+- [ ] Disconnect the internet and open both HTML files from disk.
+- [ ] Complete both investigations; try an unsupported answer and then a supported answer.
+- [ ] Replay after revealing context; confirm that later samples and final means disappear until their time.
+- [ ] Unshare the wearable; try all three day controls and confirm hidden values stay unavailable.
+- [ ] Use only the keyboard to complete the core flow and reset it.
+- [ ] Inspect at a normal laptop size, a phone-width window, and 200% zoom; ensure every essential control can be reached without horizontal clipping.
+- [ ] If printing HTML, confirm exactly three readable pages in print preview; otherwise use the inspected PDF.
+- [ ] Confirm names/majors and actual contributions; run the proposed two-classmate test and rehearse the script.
+
+## Optional maintenance
+
+To re-run focused checks with Node already installed:
+
+```sh
+node verify_exhibit.cjs
+```
+
+To regenerate the printable HTML and PDF with Python 3 already installed:
+
+```sh
+python3 build_exhibit_materials.py exhibit_panels.pdf
+```
+
+To keep the PDF elsewhere, pass the desired PDF path as the output argument. An optional second argument writes individual-page PDFs into a scratch directory for visual review.
+
+### Customize without breaking the lesson
+
+Edit the `CASES` data near the bottom of `index.html` to change fictional values or questions. Keep exactly one `homeEvents` array per case so the two days remain comparable. Heart-rate means derive from the samples, but the guide's tables and static fallback must be updated if values change.
+
+Edit `PANEL_COPY` in `index.html` for explanations, then regenerate the print materials so they stay matched. Fill actual team information and contributions in `EXHIBIT_GUIDE.md`; do not substitute fictional names or claim AI-produced code as a student's completed work without describing their real role.
+
+After substantive edits, repeat the relevant logic checks and the affected manual browser/print checks. Keep the data label and evidence limitations visible.
