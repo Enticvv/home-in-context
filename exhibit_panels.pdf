@@ -1,0 +1,164 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 3 /Kids [6 0 R 8 0 R 10 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 3004 >>
+stream
+q 0.969 0.961 0.937 rg 0 0 612 792 re f Q
+BT /F2 10 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 748 Tm (HOME, IN CONTEXT) Tj ET
+BT /F1 9 Tf 0.098 0.176 0.22 rg 1 0 0 1 390 749 Tm (A BIOENGINEERING EXHIBIT) Tj ET
+q 0.796 0.824 0.812 RG 0.8 w 44 734 m 568 734 l S Q
+BT /F3 43 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 671 Tm (What can a home) Tj ET
+BT /F3 43 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 624 Tm (tell us?) Tj ET
+q 0.894 0.941 0.914 rg 44 474 524 128 re f Q
+q 0.035 0.42 0.38 RG 3 w 70 545 m 125 585 l S Q
+q 0.035 0.42 0.38 RG 3 w 125 585 m 180 545 l S Q
+q 0.035 0.42 0.38 RG 3 w 84 555 m 84 494 l S Q
+q 0.035 0.42 0.38 RG 3 w 84 494 m 166 494 l S Q
+q 0.035 0.42 0.38 RG 3 w 166 494 m 166 555 l S Q
+q 0.035 0.42 0.38 RG 3 w 114 494 m 114 525 l S Q
+q 0.035 0.42 0.38 RG 3 w 114 525 m 139 525 l S Q
+q 0.035 0.42 0.38 RG 3 w 139 525 m 139 494 l S Q
+BT /F2 18 Tf 0.035 0.42 0.38 rg 1 0 0 1 220 561 Tm (Door opened) Tj ET
+BT /F1 14 Tf 0.098 0.176 0.22 rg 1 0 0 1 220 540 Tm (A contact event) Tj ET
+BT /F2 18 Tf 0.035 0.42 0.38 rg 1 0 0 1 220 509 Tm (Motion detected) Tj ET
+BT /F1 14 Tf 0.098 0.176 0.22 rg 1 0 0 1 220 488 Tm (A clue in a room) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 439 Tm (Everyday activity happens across a whole day, often beyond the places and) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 418 Tm (times a sensor can observe. Researchers use home sensing to help) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 397 Tm (describe routines: a motion sensor records motion in its coverage area,) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 376 Tm (while a contact sensor records a door opening or closing. These are timed) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 355 Tm (clues, not complete stories. [1]) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 321 Tm (A kitchen motion event does not by itself mean \223cooking.\224 A quiet interval) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 300 Tm (does not prove that a room is empty. The same home trace can fit different) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 279 Tm (situations. This exhibit assumes one fictional resident on two days. Can you) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 258 Tm (tell what happened earlier, or how the body responded? Make a prediction,) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 237 Tm (then investigate what another source adds.) Tj ET
+q 0.796 0.824 0.812 RG 0.8 w 44 114 m 568 114 l S Q
+BT /F1 9.5 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 93.5 Tm (Inspired by a student research interest in combining home sensing and wearable information to understand daily activity.) Tj ET
+BT /F2 9 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 64 Tm (Simulated demonstration - fictional data) Tj ET
+BT /F1 8 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 47 Tm ([1] Cook et al. \(2013\). CASAS: A Smart Home in a Box. DOI: 10.1109/MC.2012.328.) Tj ET
+BT /F1 8 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 34 Tm ([2] Shcherbina et al. \(2017\). Wrist-worn measurement accuracy. DOI: 10.3390/jpm7020003.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 3213 >>
+stream
+q 0.969 0.961 0.937 rg 0 0 612 792 re f Q
+BT /F2 10 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 748 Tm (HOME, IN CONTEXT) Tj ET
+BT /F1 9 Tf 0.098 0.176 0.22 rg 1 0 0 1 390 749 Tm (A BIOENGINEERING EXHIBIT) Tj ET
+q 0.796 0.824 0.812 RG 0.8 w 44 734 m 568 734 l S Q
+BT /F3 43 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 671 Tm (Follow the clues) Tj ET
+q 0.894 0.941 0.914 rg 44 573 252 76 re f Q
+q 0.796 0.824 0.812 RG .8 w 44 573 252 76 re S Q
+q 0.933 0.906 0.965 rg 312 573 256 76 re f Q
+q 0.796 0.824 0.812 RG .8 w 312 573 256 76 re S Q
+BT /F2 18 Tf 0.098 0.176 0.22 rg 1 0 0 1 60 618 Tm (Home sensors) Tj ET
+BT /F1 13 Tf 0.098 0.176 0.22 rg 1 0 0 1 60 594 Tm (Timed events + room context) Tj ET
+BT /F2 18 Tf 0.098 0.176 0.22 rg 1 0 0 1 328 618 Tm (Wearable) Tj ET
+BT /F1 12 Tf 0.098 0.176 0.22 rg 1 0 0 1 328 595 Tm (Earlier steps + heart-rate estimates) Tj ET
+q 0.098 0.176 0.22 RG 1.5 w 306 573 m 306 553 l S Q
+q 0.969 0.961 0.937 rg 44 489 524 64 re f Q
+q 0.098 0.176 0.22 RG .8 w 44 489 524 64 re S Q
+BT /F2 17 Tf 0.098 0.176 0.22 rg 1 0 0 1 60 526 Tm (Combine the clues) Tj ET
+BT /F1 13 Tf 0.098 0.176 0.22 rg 1 0 0 1 60 504 Tm (A comparison + a question about what remains unknown) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 451 Tm (Choose \223Start the investigation,\224 then \223Play\224 or \223Next event\224 to watch the) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 430 Tm (room pulses and recorded clues. Choose an interpretation before selecting) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 409 Tm (\223Reveal wearable clues.\224 Use \223Day A,\224 \223Day B,\224 and \223Compare\224 to) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 388 Tm (explore the evidence.) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 354 Tm (In \223A quiet evening,\224 identical home events follow different amounts of) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 333 Tm (earlier estimated stepping. In \223The same walk,\224 the route and timing are) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 312 Tm (fixed by the script, while wearable heart-rate estimates differ. The two) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 291 Tm (comparisons ask what an extra measurement contributes. These) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 270 Tm (programmed examples use simple rules, not a trained AI model. Use \223Use) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 249 Tm (wearable clues\224 to remove or restore the shared information. Notice) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 228 Tm (which conclusions disappear when evidence is unavailable.) Tj ET
+q 0.796 0.824 0.812 RG 0.8 w 44 114 m 568 114 l S Q
+BT /F1 9.5 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 93.5 Tm (Inspired by a student research interest in combining home sensing and wearable information to understand daily activity.) Tj ET
+BT /F2 9 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 64 Tm (Simulated demonstration - fictional data) Tj ET
+BT /F1 8 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 47 Tm ([1] Cook et al. \(2013\). CASAS: A Smart Home in a Box. DOI: 10.1109/MC.2012.328.) Tj ET
+BT /F1 8 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 34 Tm ([2] Shcherbina et al. \(2017\). Wrist-worn measurement accuracy. DOI: 10.3390/jpm7020003.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 3340 >>
+stream
+q 0.969 0.961 0.937 rg 0 0 612 792 re f Q
+BT /F2 10 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 748 Tm (HOME, IN CONTEXT) Tj ET
+BT /F1 9 Tf 0.098 0.176 0.22 rg 1 0 0 1 390 749 Tm (A BIOENGINEERING EXHIBIT) Tj ET
+q 0.796 0.824 0.812 RG 0.8 w 44 734 m 568 734 l S Q
+BT /F3 43 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 671 Tm (More context,) Tj ET
+BT /F3 43 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 624 Tm (better questions) Tj ET
+q 0.098 0.176 0.22 RG 2 w 44 602 m 568 602 l S Q
+BT /F2 16 Tf 0.098 0.176 0.22 rg 1 0 0 1 52 569 Tm (Recorded) Tj ET
+BT /F1 14 Tf 0.098 0.176 0.22 rg 1 0 0 1 52 542 Tm (Motion event) Tj ET
+BT /F1 14 Tf 0.098 0.176 0.22 rg 1 0 0 1 52 522 Tm (Wearable estimate) Tj ET
+BT /F2 16 Tf 0.098 0.176 0.22 rg 1 0 0 1 227 569 Tm (Supported) Tj ET
+BT /F1 14 Tf 0.098 0.176 0.22 rg 1 0 0 1 227 542 Tm (A limited) Tj ET
+BT /F1 14 Tf 0.098 0.176 0.22 rg 1 0 0 1 227 522 Tm (comparison) Tj ET
+q 0.796 0.824 0.812 RG 0.8 w 219 602 m 219 506 l S Q
+BT /F2 16 Tf 0.098 0.176 0.22 rg 1 0 0 1 402 569 Tm (Still unknown) Tj ET
+BT /F1 14 Tf 0.098 0.176 0.22 rg 1 0 0 1 402 542 Tm (Intentions) Tj ET
+BT /F1 14 Tf 0.098 0.176 0.22 rg 1 0 0 1 402 522 Tm (Exact causes) Tj ET
+q 0.796 0.824 0.812 RG 0.8 w 394 602 m 394 506 l S Q
+q 0.796 0.824 0.812 RG 0.8 w 44 506 m 568 506 l S Q
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 467 Tm (Home events describe observations in a place; wearable estimates add) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 446 Tm (information about a person\222s day and body. Combining them can support a) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 425 Tm (comparison and a better question. More information does not explain) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 404 Tm (everything.) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 370 Tm (A no-motion interval does not prove an empty room. Different heart rates) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 349 Tm (do not establish a cause, and stepping does not capture every form of) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 328 Tm (activity. Wearable estimates also need validation against reference) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 307 Tm (measurements. [2] People should have a choice about what information) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 286 Tm (they share. In this simulation, unshared clues become unavailable, never) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 265 Tm (zero. This is bioengineering: sensing hardware, physiological) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 244 Tm (measurement, computation, and design for people work together to make) Tj ET
+BT /F1 15 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 223 Tm (imperfect measurements useful and understandable.) Tj ET
+q 0.796 0.824 0.812 RG 0.8 w 44 114 m 568 114 l S Q
+BT /F1 9.5 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 93.5 Tm (Inspired by a student research interest in combining home sensing and wearable information to understand daily activity.) Tj ET
+BT /F2 9 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 64 Tm (Simulated demonstration - fictional data) Tj ET
+BT /F1 8 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 47 Tm ([1] Cook et al. \(2013\). CASAS: A Smart Home in a Box. DOI: 10.1109/MC.2012.328.) Tj ET
+BT /F1 8 Tf 0.098 0.176 0.22 rg 1 0 0 1 44 34 Tm ([2] Shcherbina et al. \(2017\). Wrist-worn measurement accuracy. DOI: 10.3390/jpm7020003.) Tj ET
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000134 00000 n 
+0000000231 00000 n 
+0000000333 00000 n 
+0000000432 00000 n 
+0000000578 00000 n 
+0000003634 00000 n 
+0000003780 00000 n 
+0000007045 00000 n 
+0000007193 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+10586
+%%EOF
